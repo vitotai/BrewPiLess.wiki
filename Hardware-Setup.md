@@ -1,0 +1,33 @@
+# Hardware Setup
+Fortunately, 3.3V is regarded as HIGH in 5V logic, so the **output** of ESP8266 can be connected directly to the devices. Luckily, DS18B20 works under 3.3V. I just replace the Arduino Nano with the ESP8266, and it works. You should still be careful not to burn the ESP8266.
+
+A lot of PINs are required, so ESP-12 or ESP-07 should be a better choice. NodeMcu development board is a simple solution for those who arn't good at soldering.
+
+Search the BrewPi DIY on homebrewtalk.com forum to find out the hardware setup, but use these ESP8266 pins in place of Arduino pins.
+This is default configuration, you can change it in `config.h`.
+
+| ESP8266 GPIO   | NodeMcu Label | Connect to       |
+| -------------- |:-------------:| :--------------------|
+| GPIO16         | D0            | Buzzer			   |
+| GPIO5          | D1            | I2C SCL             |
+| GPIO4          | D2            | I2C SDA             |
+| GPIO0          | D3            | INT from PCF8574 * Or Wakeup Button  |
+| GPIO2          | D4            | Door (not used)     |
+| GPIO14         | D5            | Cooling Actuator*   |
+| GPIO12         | D6            | Temperature Sensors |
+| GPIO13         | D7            | Heating Actuator*   |
+| GPIO15         | D8            |      			   |
+
+*cooling/heating actuator PINs are configurable.
+
+Note: The GPIOs of ESP8266 are not all **General Purpose**. Some of them has special functions, and might not be usable. For example, some PINs on my NodeMcu board don't work normally.
+**!!Important !!** It is hightly recommended to pull up GPIO0 and GPIO2 while pull down GPIO15 so that the system will start up normally instead of staying in bootrom mode in case the system crashes. Updating the system configuration and firmware also results in restart of system, and sometimes this issue happens if the circuit isn't implementated. Check this url for detail information:
+https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-and-usage
+
+**!! The rotary encoder is not supported by directly connecting it to ESP8266. That will prevents ESP8266 to boot up when the rotary encoder is at certain positions.!!** 
+
+## Support of Rotary Encoder
+Due to the special usage at bootup of GPIO0,2,15(D3,D4,D8), they can't be used as inputs for rotary encoder. One of the solution is buy an IO Expander. 
+Currently, PCF8574 is supported if you really need the rotary encoder. You will have to change the compile options in Config.h to enable this feature.
+## Wake-up button
+Without a rotary encoder input, the backlight of the LCD will never be turned-off because there is no way to "wake" it up. Since BrewPiLess can be controlled by network easily, the rotary encoder seems unnecessary. A wake-up button is a solution for this. The button connects to D3 by default and grounds D3 when pushed.
