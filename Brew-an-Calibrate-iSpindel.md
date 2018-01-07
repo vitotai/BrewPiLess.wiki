@@ -4,6 +4,7 @@ If this feature is enabled, BPL will record the TILT angles from iSpindel, expec
 2. Get the Tilt value in water(SG:1.0) before dropping it into the fermenter.
 3. Measure the Original Gravity.
 4. Enable "Calibrate iSpindel" and enter the Tilt value in water at the Gravity Device pages. This must be done before startting logging.
+![](https://github.com/vitotai/BrewPiLess/blob/master/img/gdsetting.jpg?raw=true)
 5. Start local logging.
 6. Input SG, which is the value of Original Gravity.
 7. Measure SG as usual or more frequently. Input the measured SG.
@@ -13,3 +14,7 @@ BPL will derive the formula by the Tilt values and gravity data input. If the nu
 The gravity reading to input shoud be NON temperature-corrected. The wort used to measure gravity shoud be at the same temperature as the fermenting wort. The data used to calibrate iSpindel is from the iSpindle in the fermenting wort and the gravity input. The derived formula will be used to calculate the gravity value. Temperature correction is applied on the calculated values.
 
 Note: in Brew and Calibrate mode, the gravity values displayed on the chart is calculated by the browser, or by Javascript to be exact. That gravity data can't be used in Beer Profile. The Beer Profile will use the data that users input.
+![](https://github.com/vitotai/BrewPiLess/blob/master/img/ispindel_calibrating.jpg)
+
+If BPL is in calibrating mode, there will be a lower case "f" at the bottom of the legend block. Click the "f" will bring out the calibration points and formula used.
+![](https://github.com/vitotai/BrewPiLess/raw/master/img/ispindel_formula.jpg)
