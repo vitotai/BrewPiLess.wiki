@@ -48,5 +48,5 @@ You can set multiple parameters in one command. The command after `j` is in form
  
  `U{i:0,j:0.36}`
  
- where **0** is the device ID that is assigned to the sensor during device setup, and **0.36** is the adjustment to the sensor.
+ where **0** is the **Device Slot** that is assigned to the sensor during device setup, and **0.36** is the adjustment to the sensor.
  
