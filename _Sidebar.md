@@ -1,4 +1,5 @@
 * [Hardware Setup](https://github.com/vitotai/BrewPiLess/wiki/Hardware-Setup)
+  * [Example#1](https://github.com/vitotai/BrewPiLess/wiki/Hardware-Setup-example)
 * [Initial WiFi Setup](https://github.com/vitotai/BrewPiLess/wiki/Initial-WiFi-Setup)
 * [System Setup](https://github.com/vitotai/BrewPiLess/wiki/System-Setup)
   * [SoftAP mode](https://github.com/vitotai/BrewPiLess/wiki/SoftAP-mode)
