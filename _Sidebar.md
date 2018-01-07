@@ -12,6 +12,11 @@
 * [Manual Gravity Logging](https://github.com/vitotai/BrewPiLess/wiki/Manual-Gravity-Logging)
 * [Use with Glycol](https://github.com/vitotai/BrewPiLess/wiki/Use-with-Glycol)
 * [Other URLs](https://github.com/vitotai/BrewPiLess/wiki/Other-URLs)
+  * Clear WiFi setting
+  * Format file system
+  * OTA update
 * [Overwrite pages](https://github.com/vitotai/BrewPiLess/wiki/Overwrite-web-pages)
 * [JSON Commands](https://github.com/vitotai/BrewPiLess/wiki/JSON-command)
+  * Temperature Unit
+  * Sensor Calibration
 * [FAQ](https://github.com/vitotai/BrewPiLess/wiki/FAQ)
