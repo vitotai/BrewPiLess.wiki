@@ -7,6 +7,7 @@
 * [Beer Profile](https://github.com/vitotai/BrewPiLess/wiki/Beer-Profile)
 * [iSpindel Support](https://github.com/vitotai/BrewPiLess/wiki/iSpindel-Support)
   * [Brew and Calibrate](https://github.com/vitotai/BrewPiLess/wiki/Brew-and-Calibrate-iSpindel)
+  * [iSpindel as Beer Sensor](https://github.com/vitotai/BrewPiLess/wiki/Using-iSpindel-as-Beer-Temperature-Sensor)
 * [Manual Gravity Logging](https://github.com/vitotai/BrewPiLess/wiki/Manual-Gravity-Logging)
 * [Other URLs](https://github.com/vitotai/BrewPiLess/wiki/Other-URLs)
 * [Overwrite pages](https://github.com/vitotai/BrewPiLess/wiki/Overwrite-web-pages)
