@@ -1,4 +1,4 @@
-The version of BrewPi that ported is designed to control fermenting temperature in a fridge or freezer. To control glycol cooling, some hacks are necessary:
+The version of BrewPi ported to BrewPiLess is designed to control fermenting temperature in a fridge or freezer. To control glycol cooling, some hacks are necessary:
 
 1. Set minimum cooling/heating on/off time
     open the page `http://brewpiless.local/testcmd.htm`
