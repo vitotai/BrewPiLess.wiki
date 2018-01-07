@@ -5,7 +5,7 @@ If this feature is enabled, BPL will record the TILT angles from iSpindel, expec
 3. Measure the Original Gravity.
 4. Enable "Calibrate iSpindel" and enter the Tilt value in water at the Gravity Device pages. This must be done before startting logging.
 5. Start local logging.
-6 Input SG, which is the value of Original Gravity.
+6. Input SG, which is the value of Original Gravity.
 7. Measure SG as usual or more frequently. Input the measured SG.
 
 BPL will derive the formula by the Tilt values and gravity data input. If the number of data pairs is less than 3, then linear(x) formula is used. Second order polynomial(x^2) will be derived if the number of pairs is equal to 3. If 4 or more gravity readings are available, 3 order polynomial will be derived. At the beginning, there should be two readings, 1.0 and OG. Even though you can't expect precise and correct gravity readings from the chart from the beginning, the change of gravity can be deduced by the change of Tilt values.
