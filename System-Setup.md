@@ -1,6 +1,6 @@
 Default username and password are both **brewpiless**.
 
-![](https://github.com/vitotai/BrewPiLess/blob/master/img/configv25.jpg?raw=true)
+![](https://github.com/vitotai/BrewPiLess/blob/v25pre/img/configv25.jpg?raw=true?raw=true)
 
 | Field          | Note       |
 | -------------- |:--------------------|
