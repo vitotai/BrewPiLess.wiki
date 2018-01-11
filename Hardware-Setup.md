@@ -25,8 +25,18 @@ https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-se
 
 **!! The rotary encoder is not supported by directly connecting it to ESP8266. That will prevents ESP8266 to boot up when the rotary encoder is at certain positions.!!** 
 
+## I2C LCD Support
+The default I2C LCD supported is 20x4 HD44780 LCD. BPL will scan the address of LCD, so don't worry about it.
+I2C OLED LCD of 128x64 with SH1106 and SSD1306 controllers are also supported. 
+
+To use SSD1306, add `-DOLED_LCD=true` to `build_flags`. To use SH1106, add `-DOLED_LCD=true -DBREWPI_OLED_SH1106=true`
+
+There are one additional status bar or line when using OLED LCDs. The status bar will show IP address at the first 10 minutes and time after that.
+
 ## Support of Rotary Encoder
 Due to the special usage at bootup of GPIO0,2,15(D3,D4,D8), they can't be used as inputs for rotary encoder. One of the solution is buy an IO Expander. 
 Currently, PCF8574 is supported if you really need the rotary encoder. You will have to change the compile options in Config.h to enable this feature.
+The Rotary Encoder doesn't work with OLED LCD.
+
 ## Wake-up button
 Without a rotary encoder input, the backlight of the LCD will never be turned-off because there is no way to "wake" it up. Since BrewPiLess can be controlled by network easily, the rotary encoder seems unnecessary. A wake-up button is a solution for this. The button connects to D3 by default and grounds D3 when pushed.
