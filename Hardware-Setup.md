@@ -44,5 +44,15 @@ Without a rotary encoder input, the backlight of the LCD will never be turned-of
 ## 2 Buttons
 Two simple pushdown buttons can be used to replace a rotary encoder. Connect UP button to D3 and DOWN button to D4.
 
+wo buttons are use to simulate the operation of rotary encoder, right turn, left turn, and push-down, two buttons are use: Up, Down, and simultaneous press of both.
+
+The pin allocation is defined in `Config.h`:
+
+`#define UpButtonPin NODEMCU_PIN_D3`
+
+`#define DownButtonPin NODEMCU_PIN_D4`
+
+You can change the pin allocation to your configuration. Just don't use D8, which is pulled low to enable normal booting. You might need to use pull-up  register if you choose D0, which doesn't support internal pull-up.
+
 ## 2 Buttons via PCF8574
 Use this option to share the same hardware with BrewManiacEx. UP is connect to P1 while DOWN is connect to P1. (Enter is at P2, and Start is at P3. BrewPiLess uses only two buttons.)
