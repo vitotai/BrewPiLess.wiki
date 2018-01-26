@@ -40,3 +40,9 @@ The Rotary Encoder doesn't work with OLED LCD.
 
 ## Wake-up button
 Without a rotary encoder input, the backlight of the LCD will never be turned-off because there is no way to "wake" it up. Since BrewPiLess can be controlled by network easily, the rotary encoder seems unnecessary. A wake-up button is a solution for this. The button connects to D3 by default and grounds D3 when pushed.
+
+## 2 Buttons
+Two simple pushdown buttons can be used to replace a rotary encoder. Connect UP button to D3 and DOWN button to D4.
+
+## 2 Buttons via PCF8574
+Use this option to share the same hardware with BrewManiacEx. UP is connect to P1 while DOWN is connect to P1. (Enter is at P2, and Start is at P3. BrewPiLess uses only two buttons.)
