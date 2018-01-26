@@ -10,8 +10,8 @@ This is default configuration, you can change it in `config.h`.
 | GPIO16         | D0            | Buzzer			   |
 | GPIO5          | D1            | I2C SCL             |
 | GPIO4          | D2            | I2C SDA             |
-| GPIO0          | D3            | INT from PCF8574 * Or Wakeup Button  |
-| GPIO2          | D4            | Door (not used)     |
+| GPIO0          | D3            | INT from PCF8574 * Or UP Button  |
+| GPIO2          | D4            | DOWN Button     |
 | GPIO14         | D5            | Cooling Actuator*   |
 | GPIO12         | D6            | Temperature Sensors |
 | GPIO13         | D7            | Heating Actuator*   |
