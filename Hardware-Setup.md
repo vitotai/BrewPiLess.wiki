@@ -33,15 +33,8 @@ To use SSD1306, add `-DOLED_LCD=true` to `build_flags`. To use SH1106, add `-DOL
 
 There are one additional status bar or line when using OLED LCDs. The status bar will show IP address at the first 10 minutes and time after that.
 
-## Support of Rotary Encoder
-Due to the special usage at bootup of GPIO0,2,15(D3,D4,D8), they can't be used as inputs for rotary encoder. One of the solution is buy an IO Expander. 
-Currently, PCF8574 is supported if you really need the rotary encoder. You will have to change the compile options in Config.h to enable this feature.
-The Rotary Encoder doesn't work with OLED LCD.
-
-## Wake-up button
-Without a rotary encoder input, the backlight of the LCD will never be turned-off because there is no way to "wake" it up. Since BrewPiLess can be controlled by network easily, the rotary encoder seems unnecessary. A wake-up button is a solution for this. The button connects to D3 by default and grounds D3 when pushed.
-
-## 2 Buttons
+## Input options
+### 2 Buttons - _Default configuration_
 Two simple pushdown buttons can be used to replace a rotary encoder. Connect UP button to D3 and DOWN button to D4, the default setting.
 
 The pin allocation is defined in `Config.h`:
@@ -52,5 +45,14 @@ The pin allocation is defined in `Config.h`:
 
 You can change the pin allocation to your configuration. Just don't use D8, which is pulled low to enable normal booting. You might need to use pull-up register if you choose D0, which doesn't support internal pull-up.
 
-## 2 Buttons via PCF8574
+### Rotary Encoder
+Due to the special usage at bootup of GPIO0,2,15(D3,D4,D8), they can't be used as inputs for rotary encoder. One of the solution is buy an IO Expander. 
+Currently, PCF8574 is supported if you really need the rotary encoder. You will have to change the compile options in Config.h to enable this feature.
+The Rotary Encoder doesn't work with OLED LCD.
+
+### Wake-up button
+Without a rotary encoder input, the backlight of the LCD will never be turned-off because there is no way to "wake" it up. Since BrewPiLess can be controlled by network easily, the rotary encoder seems unnecessary. A wake-up button is a solution for this. The button connects to D3 by default and grounds D3 when pushed.
+
+
+### 2 Buttons via PCF8574
 Use this option to share the same hardware with BrewManiacEx. UP is connect to P1 while DOWN is connect to P1. (Enter is at P2, and Start is at P3. BrewPiLess uses only two buttons.)
