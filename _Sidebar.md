@@ -6,8 +6,9 @@
   * [Software Configuration](https://github.com/vitotai/BrewPiLess/wiki/Software-Configuration)
 * [Initial WiFi Setup](https://github.com/vitotai/BrewPiLess/wiki/Initial-WiFi-Setup)
 * [System Setup](https://github.com/vitotai/BrewPiLess/wiki/System-Setup)
-  * [SoftAP mode](https://github.com/vitotai/BrewPiLess/wiki/SoftAP-mode)
+  * [SoftAP mode](https://github.com/vitotai/BrewPiLess/wiki/SoftAP-mode
 * [Device Setup](https://github.com/vitotai/BrewPiLess/wiki/BrewPi-Device-Setup)
+* [Using Buttons](https://github.com/vitotai/BrewPiLess/wiki/Use-Buttons)
 * [Temperature Logging](https://github.com/vitotai/BrewPiLess/wiki/Temperature-logging,-locally)
 * [Cloud Logging](https://github.com/vitotai/BrewPiLess/wiki/Log-data-to-clouds)
   * [Log to Google Spreadsheet](https://github.com/vitotai/BrewPiLess/wiki/Log-data-to-Google-Spreadsheet)
