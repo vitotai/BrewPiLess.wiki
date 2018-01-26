@@ -55,4 +55,4 @@ Without a rotary encoder input, the backlight of the LCD will never be turned-of
 
 
 ### 2 Buttons via PCF8574
-Use this option to share the same hardware with BrewManiacEx. UP is connect to P1 while DOWN is connect to P1. (Enter is at P2, and Start is at P3. BrewPiLess uses only two buttons.)
+Use this option to share the same hardware with BrewManiacEx. UP is connect to P1 while DOWN is connect to P0. (Enter is at P2, and Start is at P3. BrewPiLess uses only two buttons.)
