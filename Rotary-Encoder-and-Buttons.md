@@ -1,5 +1,21 @@
-Rotary Encoder is slick when it is installed properly. You can easily control BrewPi by single device. Turn right, left, and pushdown. The fact that only one port is needed on the panel is also a plus. However, there are disadvantages
-* You might need to use capacitors to make it work smoothly
+## Operation
+
+Rotary Encoder is slick when it is installed properly. You can easily control BrewPi by single device it the rotary encoder has pushdown function. The operation of rotary encoders:
+
+* Turn right/left to change values
+* pushdown for set/enter
+
+Buttons are simple to use. 
+
+* Press UP/DOWN to change values
+* Press UP AND DOWN for set/enter
+
+## Installation
+Only one port is needed on the panel for a rotary encoder. However, capacitors might be necessary to make it work smoothly. Including POWR/GND, 5 connections are needed. Pull-up resistors might be needed if the rotary encoder doesn't have them.
+(The description above is applicable for mechanical rotary encoders.)
+
+Depending of the type of buttons used, you might need one or two port on the panel. Due to the fact that the PINs BPL uses are already pull-up, (or internal pull-up can be enabled) only one signal and one ground connection per button are needed. No extra components are needed. Debounce circuit might be used, but it is not necessary and makes nearly no difference.
+
 * **[critical]** rotary encoder *may* not be connected to D3(GPIO0), D4(GPIO2), and D8(GPIO15).
 
 ESP8266 doesn't have much pins, there are no other pins available to use a rotary encoder. Using IO Expander, PCF8574, is a solution, which calls for extra hardware.
