@@ -41,7 +41,13 @@ You can set multiple parameters in one command. The command after `j` is in form
 | mutexDeadTime     | Minimum idle time between switch of heating and cooling.    |*1   |
 
 
-*1: Available if SettableMinimumCoolTime option is set to true, or EnableGlycol is set to true.
+*1: Available if SettableMinimumCoolTime option is set to true, or EnableGlycol is set to true. After v2.4, it is enabled by default.
+
+To view current temperature control setting, issue a single character
+
+`c`
+
+and send.
 
 ## Sensor Calibration
  The command to set sensor calibration is
