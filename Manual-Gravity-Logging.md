@@ -4,4 +4,4 @@ The SG values and OG value are stored in the local logging file. If local loggin
 
 When using "Brew and Calibrate" iSpindel, the same way is used to input the gravity readings measured by a hydrometer.
 
-OG, original gravity, is always manually input.
+OG, original gravity, is always manually input. The last one will be used if multiple inputs are available. The presence of OG is to calculate attenuation. 
