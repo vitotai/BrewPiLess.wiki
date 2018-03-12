@@ -21,7 +21,7 @@ Three conditons and their combinations can be used to specify the condition for 
 It is recommended to use other condition with stable gravity reading condition. The fermentaton usually kicks off after a period of lag. The lag usually takes from 10 hours to 24 hours. During lag time, the reading is stable.
 
 **Note:**
-1. In "Brew and Calibrate", the gravity is calculated by Javascript, the browser. The controller, BPL, has information of tilt values and _REAL_ gravity readings input. The gravity readings that you manual input is used in the decision of beer profile.
+1. In "Brew and Calibrate", the gravity is calculated by Javascript, the browser. Before v2.6, the controller, BPL, has information of tilt values and _REAL_ gravity readings input. The gravity readings that you manual input is used in the decision of beer profile. After v2.6, the formula will be updated to the controller automatically, you will be able to see the latest formula in Gravity Device page.
 2. The values used by beer profile are *filtered* values. 
 3. Attunation percentage is supported for convenience of profile reuse. 
 The real condition is based on gravity reading by simply multiplying the percentage to the original gravity. 
