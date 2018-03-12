@@ -1,3 +1,6 @@
+* Q: in Gravity Device setting page, the coefficients of formula are different from what I input.
+
+   A: Note: The formula coefficients might be different from the value input or calculated. It is due to the limited precision of float point. The difference of calculated gravity should be within 0.0001. Therefore, it should be fine.
 * Q: I can't save the device setting.
 
     A: Click the "Erase Setting" and try again.
