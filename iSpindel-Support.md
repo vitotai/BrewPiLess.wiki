@@ -10,7 +10,7 @@ To support **softAP**, set the correct settings in `System configuration`. Pleas
 | Calibrarte iSpindel | To start iSpindel calibration while fermenting.  |
 | Tilt in Water | The TILT value of iSpindel in water of gravity 1.0.  |
 | Calculated by BPL | Do the conversion from tilt angle to gravity by BrewPiLess. If this option is OFF, all the following options are not used. |
-| SG Calibration   |  Offset of gravity reading. This value will be applied(add) to the calcuated SG if SG is calculated by BrewPiLess. |
+| SG Calibration   |  Deprecated. |
 | Temp. Correction | Apply temperature correction to the calculated gravity reading. Celsius only. Usually it is 20&deg;C(68&deg;F) or 15&deg;C(59&deg;F). | 
 | Coefficients | The coefficients of the formula to calculate gravity. Note: this set of coefficients is for calcuation of **specific gravity**, **not** plato. Use 0 for x^3 term if quadratic polynomial is used.|
 | LowPass Filter Coefficient | 0~1. See following description|
@@ -18,6 +18,8 @@ To support **softAP**, set the correct settings in `System configuration`. Pleas
 
 `Calibrarte iSpindel` shoudl be set before STARTING log. The `Tilt in Water` value shoue be set at the same time. When this setting is set, BPL will not 
 calculate the gravity, nor does BPL accept the gravity value from iSpindel.
+
+After v2.6, Offset of gravity reading is not available. You can add the offset to the last parameter of the formula,the constant term, and have the same result.
 
 ### iSpindel Settting
  * the **iSpindel Name** must start with `iSpindel`, like `iSpindel000` 
