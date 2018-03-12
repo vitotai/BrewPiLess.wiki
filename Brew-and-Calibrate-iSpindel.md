@@ -13,7 +13,8 @@ BPL will derive the formula by the Tilt values and gravity data input. If the nu
 
 The gravity reading to input shoud be NON temperature-corrected. The wort used to measure gravity shoud be at the same temperature as the fermenting wort. The data used to calibrate iSpindel is from the iSpindle in the fermenting wort and the gravity input. The derived formula will be used to calculate the gravity value. Temperature correction is applied on the calculated values.
 
-Note: in Brew and Calibrate mode, the gravity values displayed on the chart is calculated by the browser, or by Javascript to be exact. That gravity data can't be used in Beer Profile. The Beer Profile will use the data that users input.
+*Note: The formula coefficients might be different from the value input or calculated. It is due to the precision of float point. The difference of calculated gravity should be within 0.0001. Therefore, it should be fine.*
+
 ![](https://github.com/vitotai/BrewPiLess/blob/master/img/ispindel_calibrating.jpg)
 
 If BPL is in calibrating mode, there will be a lower case "f" at the bottom of the legend block. Click the "f" will bring out the calibration points and formula used.
