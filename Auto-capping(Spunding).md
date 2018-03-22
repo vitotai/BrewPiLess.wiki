@@ -1,0 +1,7 @@
+Auto capping (Spunding) is a function that user can specify **time** or **gravity** to "cap" the fermenter for starting of spunding.
+
+Auto capping is enabled by assigning an **_actuator_**, a **_pin_**, in "Device Setup". Currently, only three pins can be used on ESP8266. They are cooler, heater, and door pins, default to D7, D5, and D0(after v2.7).
+
+The setting is the same as cooler or heater by assign the function to "**Capper**" and set correct _**PIN Type**_, inverted or non-inverted. Please note: to cap, BPL will set the PIN to "active". Most of the solenoids are normal closed, which is closed with power supply while most mechanical relay modules are inverted, which means it "connects" when the signal is LOW. If you are using an inverted relay to control a normal closed solenoid, PIN Type will be "non-inverted" so that when BPL set the pin to High for **Active**, the relay will in **OPEN** state, and the solenoid will be **CLOSE** state, which means "caping" the fermenter.
+
+The capping condition can be time, gravity, or manually controlled. The control pane will be shown only if an Pin is assigned for it. The default state, after assigning the pin without further action, is **Manual Open**.
