@@ -51,7 +51,7 @@ Currently, PCF8574 is supported if you really need the rotary encoder. You will 
 The Rotary Encoder doesn't work with OLED LCD.
 
 ### Wake-up button
-Without a rotary encoder input, the backlight of the LCD will never be turned-off because there is no way to "wake" it up. Since BrewPiLess can be controlled by network easily, the rotary encoder seems unnecessary. A wake-up button is a solution for this. The button connects to D3 by default and grounds D3 when pushed.
+No longer available after v2.7
 
 
 ### 2 Buttons via PCF8574
