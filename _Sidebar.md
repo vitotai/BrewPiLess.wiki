@@ -18,6 +18,7 @@
   * [iSpindel as Beer Sensor](https://github.com/vitotai/BrewPiLess/wiki/Using-iSpindel-as-Beer-Temperature-Sensor)
 * [Manual Gravity Logging](https://github.com/vitotai/BrewPiLess/wiki/Manual-Gravity-Logging)
 * [Use with Glycol](https://github.com/vitotai/BrewPiLess/wiki/Use-with-Glycol)
+* [Auto Capping(Spunding)](https://github.com/vitotai/BrewPiLess/wiki/Auto-capping(Spunding))
 * [Other URLs](https://github.com/vitotai/BrewPiLess/wiki/Other-URLs)
   * Clear WiFi setting
   * Format file system
