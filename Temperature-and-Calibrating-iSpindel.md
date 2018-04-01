@@ -18,16 +18,16 @@ Will the tilt values in these wort the same? Obviously, the answer is no. The ti
 Assuming there exists a perfect formula simple polynomial f(x) that can covert tilt values into specific gravity readings,
 f(x)=ax^3+ bx^2+ cx +d .
 Let tilt values be
-* 1.027 @ 60&deg;C tilt: x1
-* 1.035 @ 40&deg;C tilt: x2
-* 1.040 @ 20&deg;C tilt: x3
-* 1.041 @ 4&deg;C  tilt: x4
+* 1.027 @ 60&deg;C tilt: 21
+* 1.035 @ 40&deg;C tilt: 30
+* 1.040 @ 20&deg;C tilt: 40
+* 1.041 @ 4&deg;C  tilt: 45
 
 We will be able to derive the values of a, b, c, and d by using the 4 pairs of data, 
-1.027, x1
-1.035, x2
-1.040, x3
-1.041, x4
+(1.027, 21),
+(1.035, 30),
+(1.040, 40),
+(1.041, 50),
 
 This is a extreme example. Usually we use different wort of different specific gravities under roughly the same temperature, usually around 20&deg;C/68&deg;F. Therefore, using plato instead of specific gravity works fine as well. Moreover, the fermentation temperature is usually kept in a range as small as possible, which misleads us not to consider temperature correction. **The effect of ignoring temperature correction will show up when the beer is cold crashed** after end of fermentation, when the specific gravity should not change but iSpindel reports rise of specific gravity because the density of beer rises when the temperature is lowered.
 
