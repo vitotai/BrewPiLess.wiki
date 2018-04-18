@@ -7,8 +7,6 @@ To support **softAP**, set the correct settings in `System configuration`. Pleas
 | Setting   | Description       |
 | -------------- |:---------------------------------|
 | iSpindel         | To enable iSpindel support.   	   |
-| Calibrarte iSpindel | To start iSpindel calibration while fermenting.  |
-| Tilt in Water | The TILT value of iSpindel in water of gravity 1.0.  |
 | Calculated by BPL | Do the conversion from tilt angle to gravity by BrewPiLess. If this option is OFF, all the following options are not used. |
 | SG Calibration   |  Deprecated. |
 | Temp. Correction | Apply temperature correction to the calculated gravity reading. Celsius only. Usually it is 20&deg;C(68&deg;F) or 15&deg;C(59&deg;F). | 
@@ -16,8 +14,7 @@ To support **softAP**, set the correct settings in `System configuration`. Pleas
 | LowPass Filter Coefficient | 0~1. See following description|
 | Gravity Stability Threshold | Integer value. 1 point = 0.001.  |
 
-`Calibrarte iSpindel` shoudl be set before STARTING log. The `Tilt in Water` value shoue be set at the same time. When this setting is set, BPL will not 
-calculate the gravity, nor does BPL accept the gravity value from iSpindel.
+When running "Brew N Cal", the coefficients of the formula will be updated by the web page frontend. BPL will calculate gravity based on the updated formula automatically. Please note that, due to the limited precision of float on ESP8266, the values might be different from what you can see on the browser. 
 
 After v2.6, Offset of gravity reading is not available. You can add the offset to the last parameter of the formula,the constant term, and have the same result.
 
