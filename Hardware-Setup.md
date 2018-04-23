@@ -51,7 +51,7 @@ Currently, PCF8574 is supported if you really need the rotary encoder. You will 
 The Rotary Encoder doesn't work with OLED LCD.
 
 ### Wake-up button
-No longer available after v2.7
+No longer available after v2.7. Two-button configuration will work on the hardware setup for Wake-up button and pressing the button will "wake up" BPL also.
 
 
 ### 2 Buttons via PCF8574
