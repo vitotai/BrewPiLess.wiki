@@ -2,6 +2,7 @@
   * [Example#1](https://github.com/vitotai/BrewPiLess/wiki/Hardware-Setup-example)
   * [SONOFF](https://github.com/vitotai/BrewPiLess/wiki/SONOFF)
   * [Thorrax’s Board](https://github.com/thorrak/brewpi-esp8266)
+* [Localization of web frontend](https://github.com/vitotai/BrewPiLess/wiki/Localization-of-web-pages)
 * [Flash layout and New Frontend](https://github.com/vitotai/BrewPiLess/wiki/Flash-Layout-and-New-Frontend)
 * [Software Installation](https://github.com/vitotai/BrewPiLess/wiki/Software-Installation)
   * [Software Configuration](https://github.com/vitotai/BrewPiLess/wiki/Software-Configuration)
