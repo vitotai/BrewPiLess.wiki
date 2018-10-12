@@ -8,6 +8,7 @@ Remote logging can be used to post data to a HTTP server that BrewPiLess can con
 | %F         | fridge setting   |
 | %r         | room temperature   |
 | %g         | gravity   |
+| %p         | Plato   |
 | %t         | tilt value from iSpindel   |
 | %a         | auxiliary temperature   |
 | %v         | external device voltage   |
@@ -20,12 +21,5 @@ If the method is `GET`, the data will append to the url with additional `?`, so 
 `http://api.thingspeak.com/update?api_key=TheRealApiKeyHere&field1=20.0&field2=18.3`.
 (GET is usually not recommended.)
 The `Data Type` field is used as "Content-Type" in HTTP protocol. When it is left blank, the default value of `application/x-www-form-urlencoded` will be used. The default type is good for content like `A=V1&B=V2`.
-
-
-Example setting for Thingspeak.com
-![](https://github.com/vitotai/BrewPiLess/blob/master/img/log_thingSpeak.jpg?raw=true)
-
-Example setting for ubidots.com
-![](https://github.com/vitotai/BrewPiLess/blob/master/img/log_ubidots.jpg?raw=true)
 
 Due to the memory limitation, HTTPS is not supported. Therefore, if you want to send data to a service that supports only HTTPS, an additional proxy is needed.
