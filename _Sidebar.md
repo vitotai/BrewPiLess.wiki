@@ -14,6 +14,7 @@
 * [Using Buttons & Menu](https://github.com/vitotai/BrewPiLess/wiki/Use-Buttons-and-Menu)
 * [Temperature Logging](https://github.com/vitotai/BrewPiLess/wiki/Temperature-logging,-locally)
 * [Cloud Logging](https://github.com/vitotai/BrewPiLess/wiki/Log-data-to-clouds)
+  * [ubdots.com](https://github.com/vitotai/BrewPiLess/wiki/Logging-to-ubidots.com)
   * [Log to Google Spreadsheet](https://github.com/vitotai/BrewPiLess/wiki/Log-data-to-Google-Spreadsheet)
 * [Beer Profile](https://github.com/vitotai/BrewPiLess/wiki/Beer-Profile)
 * [iSpindel Support](https://github.com/vitotai/BrewPiLess/wiki/iSpindel-Support)
