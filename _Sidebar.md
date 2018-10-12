@@ -17,6 +17,7 @@
   * [Generic HTTP](https://github.com/vitotai/BrewPiLess/wiki/Generic-HTTP-Logging)
   * [ubdots.com](https://github.com/vitotai/BrewPiLess/wiki/Logging-to-ubidots.com)
   * [thingspeak.com](https://github.com/vitotai/BrewPiLess/wiki/Logging-to-thingspeak.com)
+  * [Brewfather](https://github.com/vitotai/BrewPiLess/wiki/Logging-to-Brewfather)
   * [Log to Google Spreadsheet](https://github.com/vitotai/BrewPiLess/wiki/Log-data-to-Google-Spreadsheet)
 * [Beer Profile](https://github.com/vitotai/BrewPiLess/wiki/Beer-Profile)
 * [iSpindel Support](https://github.com/vitotai/BrewPiLess/wiki/iSpindel-Support)
