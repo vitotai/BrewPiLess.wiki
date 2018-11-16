@@ -10,7 +10,7 @@ OTA update page. Upload the binary image to update the system.
 
 * http://brewpiless.local:8008/format-spiffs
 
-To format File System. The file system sometimes gets corrupt or fragmented. Unfortunately, there is no utitlity like PC Tooles or FSCK. This url provides a way to format the file system. Please Note, ALL data and settings will be gone after formatting.
+To format File System. The file system sometimes gets corrupt or fragmented. Unfortunately, there is no utitlity like PC Tools or FSCK. This url provides a way to format the file system. Please Note, ALL data and settings will be gone after formatting.
 
 * http://brewpiless.local/erasewifisetting
 
