@@ -6,7 +6,7 @@ Auto capping is enabled by assigning an **_actuator_**, a **_pin_**, in "Device 
 
 The setting is the same as cooler or heater by assign the function to "**Capper**" and set correct _**PIN Type**_, inverted or non-inverted. 
 
-The capping condition can be time, gravity, or manually controlled. The control pane will be shown only if an Pin is assigned for it. The default state, after assigning the pin without further action, is **Manual Open**.
+The capping condition can be time, gravity, or manually controlled. The control pane will be shown only when a Pin is assigned for it. The default state, after assigning the pin without further action, is **Manual Open**.
 ![Capping Control and status](https://github.com/vitotai/BrewPiLess/blob/master/img/capping_info.jpg?raw=true)
 
 Note: to cap, BPL will set the PIN to "active". Most of the solenoids are normal closed, which is closed with power supply while most mechanical relay modules are inverted, which means it "connects" when the signal is LOW. If you are using an inverted relay to control a normal closed solenoid, PIN Type will be "non-inverted" so that when BPL set the pin to High for **Active**, the relay will in **OPEN** state, and the solenoid will be **CLOSE** state, which means "caping" the fermenter. The following table illustrates the combination of relays and solenoid type.
