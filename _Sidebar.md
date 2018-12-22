@@ -28,6 +28,7 @@
 * [Auto Capping(Spunding)](https://github.com/vitotai/BrewPiLess/wiki/Auto-capping(Spunding))
 * [MQTT Remote Control](https://github.com/vitotai/BrewPiLess/wiki/MQTT-Remote-Control)
   * [ubidots.com](https://github.com/vitotai/BrewPiLess/wiki/MQTT-remote-control-by-ubidots.com)
+* [Pressure Monitor and Control](https://github.com/vitotai/BrewPiLess/wiki/Pressure-Transducer-and-Pressure-Transducer-control)
 * [Other URLs](https://github.com/vitotai/BrewPiLess/wiki/Other-URLs)
   * Clear WiFi setting
   * Format file system
