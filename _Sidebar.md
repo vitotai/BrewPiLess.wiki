@@ -26,6 +26,8 @@
 * [Manual Gravity Logging](https://github.com/vitotai/BrewPiLess/wiki/Manual-Gravity-Logging)
 * [Use with Glycol](https://github.com/vitotai/BrewPiLess/wiki/Use-with-Glycol)
 * [Auto Capping(Spunding)](https://github.com/vitotai/BrewPiLess/wiki/Auto-capping(Spunding))
+* [MQTT Remote Control](https://github.com/vitotai/BrewPiLess/wiki/MQTT-Remote-Control)
+  * [ubidots.com](https://github.com/vitotai/BrewPiLess/wiki/MQTT-remote-control-by-ubidots.com)
 * [Other URLs](https://github.com/vitotai/BrewPiLess/wiki/Other-URLs)
   * Clear WiFi setting
   * Format file system
