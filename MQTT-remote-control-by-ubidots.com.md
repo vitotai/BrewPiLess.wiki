@@ -2,6 +2,10 @@
 ### Step 1. create variables
 Go to the device page, and add two variables, "mode" and "setTemp".
 
+![](https://github.com/vitotai/BrewPiLess/blob/v35pre/img/ubidots.variable.jpg?raw=true)
+
+Make sure the "api label" is correctly set.
+
 ### Step 2. create controls
 Go to dashboard. Click "+"(Add widget) to add a **slider** control:
 ![New Control](https://github.com/vitotai/BrewPiLess/blob/v35pre/img/ubidots.add.control.jpg?raw=true)
